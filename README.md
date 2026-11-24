@@ -182,11 +182,9 @@ Programming Methodology (or IOOPM for short). In 2021 I was the
 proud recipient of the Union of Engineering and Science Student's
 Teaching Award!
 
-Since 2023 I also teach a 5 ECTS credit course on Programming
-Language Semantics.
-
 Previous courses taught include:
 
+* Programming Language Semantics (5 ECTS, UU), 2023-2025
 * Computer Hardware Engineering (7.5 ECTS, KTH), 2019
 * Program Design and Data Structures (20 ECTS, UU), 2016-2017
 * Imperative and Object-Oriented Programming Methodology (20 ECTS,
@@ -208,7 +206,6 @@ I have supervised the following PhD students to completion:
 [](I am currently supervising the following bachelor thesis projects:)
 
 [](* Emma Angetun -- Extending the Object Calculus OOlong)
-[](* Linus Waehler -- Can ChatGPT Achieve Mastery? Using ChatCPT to Pass a Second Year University Programming Course)
 
 I have supervised the following master thesis projects:
 
@@ -222,6 +219,7 @@ I have supervised the following bachelor thesis projects:
 * Hampus Toft -- [Mechanizing Proofs from a Course on Programming Language Semantics in Lean](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-592902)
 * Richard Widén -- [Compiling a Functional Language to LLVM IR using Trieste](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-568712)
 * Hugo Lönnqvist Österberg -- [Implementing Dataflow Analysis for an Imperative Programming Language in Trieste](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-559283)
+* Linus Wähler -- [Can ChatGPT Achieve Mastery?: Using ChatGPT to Pass a Second Year University Course](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-603458)
 * Victor Odebäck -- [CTriPio: Developing an Intermediate Representation of C code in Trieste for Static Analysis](http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1891513&dswid=-9888)
 * Tage Johansson -- [A Strongly Typed Shell with Full Control over Side Effects](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1864006&dswid=-4984)
 * Jonas Olander -- [Separate Compiling for Encore](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-330697)
