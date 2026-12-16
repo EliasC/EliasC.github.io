@@ -60,8 +60,7 @@ I am always interested in discussing collaboration!
 
 Publications and Presentations
 ------------------------------
-* [2026] When Behaviours Have to Happen: An Axiomatic Model of Causality in Behaviour-Oriented Concurrency -- CONCUR'26 ([paper]( https://doi.org/10.4230/LIPIcs.CONCUR.2026.23
-))
+* [2026] When Behaviours Have to Happen: An Axiomatic Model of Causality in Behaviour-Oriented Concurrency -- CONCUR'26 ([paper]( https://doi.org/10.4230/LIPIcs.CONCUR.2026.23))
 * [2025] Decoupling Isolation and Concurrency: An Actor-Centric View of Behaviour-Oriented Concurrency -- GulFest ([paper](papers/gulfest.pdf))
 * [2024] Trieste: A C++ DSL for Flexible Tree Rewriting -- SLE'24 ([paper](papers/sle24.pdf))
 * [2024] Arrays in Practice: An Empirical Study of Array Access
@@ -219,7 +218,7 @@ I have supervised the following bachelor thesis projects:
 * Hampus Toft -- [Mechanizing Proofs from a Course on Programming Language Semantics in Lean](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-592902)
 * Richard Widén -- [Compiling a Functional Language to LLVM IR using Trieste](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-568712)
 * Hugo Lönnqvist Österberg -- [Implementing Dataflow Analysis for an Imperative Programming Language in Trieste](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-559283)
-* Linus Wähler -- [Can ChatGPT Achieve Mastery?: Using ChatGPT to Pass a Second Year University Course](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-603458)
+* Linus Waehler -- [Can ChatGPT Achieve Mastery?: Using ChatGPT to Pass a Second Year University Course](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-603458)
 * Victor Odebäck -- [CTriPio: Developing an Intermediate Representation of C code in Trieste for Static Analysis](http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1891513&dswid=-9888)
 * Tage Johansson -- [A Strongly Typed Shell with Full Control over Side Effects](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1864006&dswid=-4984)
 * Jonas Olander -- [Separate Compiling for Encore](http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-330697)
